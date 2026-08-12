@@ -1,0 +1,128 @@
+/* Google Fonts — deben ir antes que cualquier otra regla */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto+Mono:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  /* ===================================================================
+     COLORS — High-Contrast Precision
+     Patrón color / on-color para garantizar contraste.
+     =================================================================== */
+  --color-background: #000000;
+  --color-on-background: #ffffff;
+  --color-surface: #111111;
+  --color-on-surface: #e0e0e0;
+  --color-primary: #d91921;
+  --color-on-primary: #ffffff;
+  --color-secondary: #2b2b2b;
+  --color-on-secondary: #cccccc;
+
+  --color-surface-dim: #1f0f0d;
+  --color-surface-bright: #493432;
+  --color-surface-container-lowest: #190a08;
+  --color-surface-container-low: #291715;
+  --color-surface-container: #2d1b19;
+  --color-surface-container-high: #392523;
+  --color-surface-container-highest: #44302d;
+  --color-surface-variant: #44302d;
+  --color-on-surface-variant: #e7bdb8;
+  --color-surface-tint: #ffb4ac;
+
+  --color-inverse-surface: #fcdbd7;
+  --color-inverse-on-surface: #402b29;
+  --color-inverse-primary: #c00015;
+
+  --color-outline: #ad8884;
+  --color-outline-variant: #5d3f3c;
+
+  --color-primary-container: #d91921;
+  --color-on-primary-container: #ffeeec;
+  --color-secondary-container: #474746;
+  --color-on-secondary-container: #b6b5b4;
+
+  --color-tertiary: #98cbff;
+  --color-on-tertiary: #003354;
+  --color-tertiary-container: #0073b6;
+  --color-on-tertiary-container: #ebf3ff;
+
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+
+  --color-primary-fixed: #ffdad6;
+  --color-primary-fixed-dim: #ffb4ac;
+  --color-on-primary-fixed: #410002;
+  --color-on-primary-fixed-variant: #93000d;
+  --color-secondary-fixed: #e4e2e1;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-on-secondary-fixed: #1b1c1c;
+  --color-on-secondary-fixed-variant: #474746;
+  --color-tertiary-fixed: #cfe5ff;
+  --color-tertiary-fixed-dim: #98cbff;
+  --color-on-tertiary-fixed: #001d33;
+  --color-on-tertiary-fixed-variant: #004a78;
+
+  /* ===================================================================
+     TYPOGRAPHY — familias
+     =================================================================== */
+  --font-display: "Oswald", sans-serif;
+  --font-text: "Roboto Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* TYPOGRAPHY — escalas */
+  --text-display-lg: 72px;
+  --text-display-lg--line-height: 80px;
+  --text-display-lg--font-weight: 700;
+  --text-display-lg--letter-spacing: -0.02em;
+
+  --text-headline-lg: 48px;
+  --text-headline-lg--line-height: 56px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 32px;
+  --text-headline-md--line-height: 40px;
+  --text-headline-md--font-weight: 700;
+
+  --text-headline-sm: 24px;
+  --text-headline-sm--line-height: 32px;
+  --text-headline-sm--font-weight: 700;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-caps: 14px;
+  --text-label-caps--line-height: 16px;
+  --text-label-caps--font-weight: 600;
+  --text-label-caps--letter-spacing: 0.05em;
+
+  --text-code-sm: 12px;
+  --text-code-sm--line-height: 16px;
+  --text-code-sm--font-weight: 400;
+
+  /* ===================================================================
+     ROUNDED
+     =================================================================== */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+
+  /* ===================================================================
+     SPACING
+     =================================================================== */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-xxl: 64px;
+  --spacing-xxxl: 128px;
+}

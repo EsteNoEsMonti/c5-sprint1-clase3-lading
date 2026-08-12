@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Galactic Empire Recruitment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-surface": "#fcdbd7",
+                        "on-primary": "#FFFFFF",
+                        "on-surface-variant": "#e7bdb8",
+                        "surface-container-high": "#392523",
+                        "inverse-primary": "#c00015",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed-variant": "#004a78",
+                        "on-background": "#fcdbd7",
+                        "tertiary-fixed-dim": "#98cbff",
+                        "on-secondary-container": "#b6b5b4",
+                        "surface-container-low": "#291715",
+                        "on-secondary-fixed-variant": "#474746",
+                        "primary-fixed": "#ffdad6",
+                        "inverse-on-surface": "#402b29",
+                        "outline-variant": "#5d3f3c",
+                        "surface-dim": "#1f0f0d",
+                        "on-primary-container": "#ffeeec",
+                        "error": "#ffb4ab",
+                        "surface": "#111111",
+                        "on-tertiary": "#003354",
+                        "primary": "#ffb4ac",
+                        "secondary-fixed": "#e4e2e1",
+                        "tertiary-fixed": "#cfe5ff",
+                        "primary-container": "#d91921",
+                        "surface-bright": "#493432",
+                        "surface-tint": "#ffb4ac",
+                        "on-secondary": "#CCCCCC",
+                        "tertiary": "#98cbff",
+                        "on-tertiary-fixed": "#001d33",
+                        "surface-container-highest": "#44302d",
+                        "surface-container": "#2d1b19",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#c8c6c5",
+                        "secondary-container": "#474746",
+                        "error-container": "#93000a",
+                        "background": "#000000",
+                        "outline": "#ad8884",
+                        "on-primary-fixed-variant": "#93000d",
+                        "tertiary-container": "#0073b6",
+                        "on-tertiary-container": "#ebf3ff",
+                        "surface-container-lowest": "#190a08",
+                        "surface-variant": "#44302d",
+                        "on-primary-fixed": "#410002",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "inverse-surface": "#fcdbd7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "xs": "8px",
+                        "xxxl": "128px",
+                        "lg": "32px",
+                        "md": "24px",
+                        "xxl": "64px",
+                        "sm": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Oswald"],
+                        "body-lg": ["JetBrains Mono"],
+                        "headline-sm": ["Oswald"],
+                        "headline-md": ["Oswald"],
+                        "code-sm": ["JetBrains Mono"],
+                        "body-md": ["JetBrains Mono"],
+                        "label-caps": ["Oswald"],
+                        "display-lg": ["Oswald"],
+                        "body-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "code-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-caps": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["72px", { "lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #000000; color: #fcdbd7; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 1; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar from JSON -->
+<nav class="fixed top-0 w-full z-50 bg-background dark:bg-background border-b border-secondary">
+<div class="flex justify-between items-center px-lg h-xxl w-full mx-auto max-w-[1440px]">
+<div class="font-headline-md text-headline-md text-primary uppercase tracking-tighter">
+                GALACTIC EMPIRE
+            </div>
+<div class="hidden md:flex gap-lg items-center">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1 uppercase" href="#">DIVISIONS</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-all duration-150 p-2 uppercase" href="#">BENEFITS</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-all duration-150 p-2 uppercase" href="#">LOCATIONS</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-all duration-150 p-2 uppercase" href="#">COMMAND</a>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-lg py-sm uppercase hover:opacity-80 transition-opacity">
+                ENLIST
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[128px]">
+<!-- Hero Section -->
+<section class="h-[100vh] flex flex-col justify-center items-start px-lg md:px-[64px] max-w-[1440px] mx-auto relative border-b border-secondary">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30 grayscale contrast-150" data-alt="A massive, brutalist architectural structure resembling a star destroyer hanger or imperial space station interior. The scene is dominated by deep space blacks, harsh white angular lighting, and menacing, glowing crimson red warning lights. The mood is oppressive, orderly, and immense, emphasizing technical precision and raw industrial power in a cinematic composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH7ZtTtuCJYCFEWfxaz_hlrGGzr0yyujGWrbifHxk13vQ2Xtsf60KRXpVGFeN-JFwSjdipRqftfd_bRt8v82ef9g2SXQjnGSJev0dl_8b8goojKO65btoe3P7-x9tx7JysrPSyuD9Y8szVzZben-Mab_pDEqcD9OQWgsQp5kL5_0J1JLa3gj5rK8HQx35gYdn3HD3XTwoZEZB12pmrL6LRzuDZpFP9zaqasjriEMma5WGnnPzE_E7Y"/>
+</div>
+<div class="z-10 w-full md:w-2/3">
+<h1 class="font-display-lg text-display-lg text-primary uppercase mb-lg">ORDER. PEACE. UNITY.</h1>
+<p class="font-body-lg text-body-lg text-secondary mb-xl max-w-2xl">The galaxy is in chaos. Bring stability to the stars.</p>
+<button class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-xl py-md uppercase hover:bg-inverse-primary transition-colors border-2 border-primary-container hover:border-inverse-primary">
+                    ENLIST TODAY
+                </button>
+</div>
+</section>
+<!-- Benefits Grid Section -->
+<section class="py-xxxl px-lg md:px-[64px] max-w-[1440px] mx-auto border-b border-secondary">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="bg-surface p-lg border border-secondary flex flex-col gap-md">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="shield">shield</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Galactic Security</h3>
+<p class="font-body-md text-body-md text-secondary">Ensure the safety of trillions. Enforce the will of the Emperor across the outer rim territories.</p>
+</div>
+<div class="bg-surface p-lg border border-secondary flex flex-col gap-md">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="rocket_launch">rocket_launch</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Advanced Technology</h3>
+<p class="font-body-md text-body-md text-secondary">Operate the most sophisticated machinery and weaponry ever developed in galactic history.</p>
+</div>
+<div class="bg-surface p-lg border border-secondary flex flex-col gap-md">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="military_tech">military_tech</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">Supreme Purpose</h3>
+<p class="font-body-md text-body-md text-secondary">Find your calling within a structured hierarchy designed to bring perfection to a flawed universe.</p>
+</div>
+</div>
+</section>
+<!-- Career Divisions Section -->
+<section class="py-xxxl px-lg md:px-[64px] max-w-[1440px] mx-auto border-b border-secondary">
+<h2 class="font-headline-md text-headline-md uppercase text-primary mb-xl">Career Divisions</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="group bg-surface border border-secondary hover:border-primary transition-colors cursor-pointer flex flex-col relative h-[400px]">
+<div class="h-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300" data-alt="A stark, high-contrast portrait of an elite imperial soldier in sleek, angular white and black armor. The lighting is harsh and dramatic, casting sharp shadows against a pure black background. Accents of stark primary red illuminate weapon details. The aesthetic is brutalist, technical, and intimidating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMdCiCgCnS21sfBlx0X9cb6v348vmtwwEUCJLWNTBLSmcUge-99pTmJepnVvxkXgxOheW9-3n5LOaFG9P582giuBhccRgnc7qLubAOxbz8oqO2gxaIp2UqVQ4VnmD6mWFtVInAhYF_YgUPlNnp17tNUWiEAf7Gp11PxeIZf2Uxw44gxZVb1nXH6bLlfwfoplIrRwnvcFL8IArz_dllnGSm0BsUfjSPkud0WaRK9Z7qmZKtnqc6CxsK"/>
+</div>
+<div class="p-lg flex flex-col flex-grow justify-between border-t border-secondary">
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">Assault Infantry</h3>
+<div class="bg-secondary text-background font-code-sm text-code-sm px-2 py-1 uppercase self-start mt-auto">ID: TK-421</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface border border-secondary hover:border-primary transition-colors cursor-pointer flex flex-col relative h-[400px]">
+<div class="h-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300" data-alt="A focused, intense pilot seated in a claustrophobic, highly technical cockpit of a starfighter. The scene is lit by glowing red instrument panels against a pitch-black space backdrop visible through an angular viewport. The pilot's helmet is black and glossy, reflecting the harsh lighting. The aesthetic is raw, mechanical, and urgent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3YoPwc9fdjnmCIXcSFmc7f3Lir_sHw0IiYTTp7UDwwUtA5JvFl1rFdgsEhyWBG-2s4HmPpA9A8dYMhYZiS0YFyvZsMF5r3ra8wSbIrCMAtusWvJ8_uxUb4ONFQiV3fh-prmzRCV0yqt3HHQVAL-OkKisal6OePK4ez9T4eJ2lq7LQKBNMPsX3lw3b2NE6IuoRXGskz1Ma_jsaMXel9iydZHyydtpTO6zOvRB5dzNEPFoiuEw2x_pC"/>
+</div>
+<div class="p-lg flex flex-col flex-grow justify-between border-t border-secondary">
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">Starfighter Pilot</h3>
+<div class="bg-secondary text-background font-code-sm text-code-sm px-2 py-1 uppercase self-start mt-auto">ID: DS-61-2</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface border border-secondary hover:border-primary transition-colors cursor-pointer flex flex-col relative h-[400px]">
+<div class="h-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-300" data-alt="A massive, industrial engineering bay bathed in stark white light and deep black shadows. Silhouetted figures in uniform monitor complex, brutalist machinery. A monolithic, geometric engine core dominates the center, emitting a faint, menacing red glow. The scene conveys massive scale, cold efficiency, and technological dominance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApuuwp76UhyBhSOko1UP3noQ0rfJErvUkVMpz6CEeGY85x1nbZNQkyAbzoYKyO0BD9jiNyadddKz8r_sBg8bUtCdyurlHARDDxVn8Y62oaG4OQ168fkicBQK6blTAbctHJQAKHXmgcQJlQGJ-Y9y_QMMfJbG32ceo6ssXmwdsCasdhAtV4OKPjPsdQVdUJ_NWaP9fKdtoJjCKlvzmQQe1AP9xDFYiXHekATV-JlGHbHu8Lz4z22rg3"/>
+</div>
+<div class="p-lg flex flex-col flex-grow justify-between border-t border-secondary">
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface group-hover:text-primary transition-colors">Imperial Engineering</h3>
+<div class="bg-secondary text-background font-code-sm text-code-sm px-2 py-1 uppercase self-start mt-auto">ID: EN-1138</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recruitment Form Section -->
+<section class="py-xxxl px-lg md:px-[64px] max-w-[800px] mx-auto">
+<h2 class="font-headline-md text-headline-md uppercase text-primary mb-xl border-b border-secondary pb-sm">Enlistment Protocol</h2>
+<form class="flex flex-col gap-lg bg-surface p-xl border border-secondary">
+<div class="flex flex-col gap-xs">
+<label class="font-code-sm text-code-sm text-secondary uppercase">Citizen Identification</label>
+<input class="bg-background border border-secondary text-on-surface font-body-md focus:border-primary focus:ring-0 w-full p-sm uppercase placeholder-secondary-fixed-dim" placeholder="ENTER ID SEQUENCE" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-code-sm text-code-sm text-secondary uppercase">Planet of Origin</label>
+<input class="bg-background border border-secondary text-on-surface font-body-md focus:border-primary focus:ring-0 w-full p-sm uppercase placeholder-secondary-fixed-dim" placeholder="ENTER SYSTEM DESIGNATION" type="text"/>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-code-sm text-code-sm text-secondary uppercase">Desired Division</label>
+<select class="bg-background border border-secondary text-on-surface font-body-md focus:border-primary focus:ring-0 w-full p-sm uppercase appearance-none cursor-pointer">
+<option value="infantry">Assault Infantry</option>
+<option value="pilot">Starfighter Pilot</option>
+<option value="engineering">Imperial Engineering</option>
+</select>
+</div>
+<button class="bg-primary-container text-on-primary-container font-headline-sm text-headline-sm px-xl py-lg uppercase mt-md hover:bg-inverse-primary transition-colors w-full border-none" type="submit">
+                    SUBMIT
+                </button>
+</form>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="bg-surface dark:bg-surface border-t border-secondary w-full">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg py-xl gap-sm max-w-[1440px] mx-auto w-full">
+<div class="font-label-caps text-label-caps text-primary uppercase">
+                © 42 ABY IMPERIAL SECTOR COMMAND. ALL RIGHTS RESERVED. SUBMISSION IS MANDATORY.
+            </div>
+<div class="flex gap-md font-body-sm text-body-sm text-secondary dark:text-secondary">
+<a class="text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Imperial Protocol</a>
+<a class="text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Security Directives</a>
+<a class="text-secondary-fixed-dim hover:text-primary transition-colors" href="#">Data Sovereignty</a>
+</div>
+</div>
+</footer>
+</body></html>
